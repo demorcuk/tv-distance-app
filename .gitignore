@@ -1,0 +1,20 @@
+# Gradle and Android build output
+.gradle/
+**/build/
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Kotlin and Java tooling
+.kotlin/
+out/
+
+# Signing material and local environment files
+*.jks
+*.keystore
+secrets.properties
+
+# macOS
+.DS_Store
